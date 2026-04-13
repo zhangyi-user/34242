@@ -1,0 +1,470 @@
+﻿========================================  Process Dependency Tree  ========================================
+
+AggregatorHost (PID: 7044) - 7.82MB [Orphan]
+
+AppHelperCap (PID: 3056) - 14.02MB [Orphan]
+
+ApplicationFrameHost (PID: 91408) - 33.61MB [Orphan]
+
+ChsIME (PID: 18108) - 9.42MB [Orphan]
+
+conhost (PID: 15916) - 6.48MB [Orphan]
+
+conhost (PID: 97476) - 8.56MB [Orphan]
+
+conhost (PID: 11888) - 8.86MB [Orphan]
+
+conhost (PID: 1884) - 0.98MB [Orphan]
+
+conhost (PID: 6156) - 1.57MB [Orphan]
+
+csrss (PID: 1084) - 7.04MB [Orphan]
+
+csrss (PID: 836) - 4.18MB [Orphan]
+
+ctfmon (PID: 11468) - 27.39MB [Orphan]
+
+DiagsCap (PID: 3020) - 5.03MB [Orphan]
+
+dllhost (PID: 97216) - 12.27MB [Orphan]
+
+dwm (PID: 1716) - 156.17MB [Orphan]
+
+elevation_service (PID: 13624) - 13.84MB [Orphan]
+
+explorer (PID: 93480) - 301.46MB [Orphan]
+
+Feishu (PID: 95912) - 260.67MB [Orphan]
+
+Feishu (PID: 95512) - 47.2MB [Orphan]
+
+Feishu (PID: 98292) - 189.27MB [Orphan]
+
+Feishu (PID: 96236) - 30.13MB [Orphan]
+
+Feishu (PID: 93044) - 140.58MB [Orphan]
+
+Feishu (PID: 22412) - 41.36MB [Orphan]
+
+Feishu (PID: 20904) - 30.15MB [Orphan]
+
+Feishu (PID: 63924) - 172.16MB [Orphan]
+
+Feishu (PID: 30304) - 290.59MB [Orphan]
+
+fontdrvhost (PID: 1496) - 14.59MB [Orphan]
+
+fontdrvhost (PID: 1480) - 0.83MB [Orphan]
+
+HotkeyServiceDSU (PID: 4672) - 4.5MB [Orphan]
+
+HPAudioControl_19H1 (PID: 95336) - 2.18MB [Orphan]
+
+IntelCpHDCPSvc (PID: 1232) - 2.13MB [Orphan]
+
+IntelGraphicsSoftware.Service (PID: 5980) - 26.51MB [Orphan]
+
+jhi_service (PID: 5140) - 2.23MB [Orphan]
+
+LanWlanWwanSwitchingServiceDSU (PID: 6132) - 6.63MB [Orphan]
+
+LMS (PID: 5172) - 11.08MB [Orphan]
+
+LockApp (PID: 89868) - 105.64MB [Orphan]
+
+LsaIso (PID: 1320) - 1.31MB [Orphan]
+
+lsass (PID: 1328) - 24.38MB [Orphan]
+
+Memory Compression (PID: 2820) - 1097.34MB [Orphan]
+
+MicrosoftStartFeedProvider (PID: 92504) - 46.48MB [Orphan]
+
+MpDefenderCoreService (PID: 5192) - 17.61MB [Orphan]
+
+msedge (PID: 92640) - 696.03MB [Orphan]
+
+msedge (PID: 94312) - 128.98MB [Orphan]
+
+msedge (PID: 90532) - 5.82MB [Orphan]
+
+msedge (PID: 37152) - 146.08MB [Orphan]
+
+msedge (PID: 65268) - 153.91MB [Orphan]
+
+msedge (PID: 97500) - 7.07MB [Orphan]
+
+msedge (PID: 101248) - 7.04MB [Orphan]
+
+msedge (PID: 101352) - 119.73MB [Orphan]
+
+msedge (PID: 99720) - 2.57MB [Orphan]
+
+msedge (PID: 97752) - 26.8MB [Orphan]
+
+msedge (PID: 99668) - 8.95MB [Orphan]
+
+msedge (PID: 15248) - 14.62MB [Orphan]
+
+msedge (PID: 18428) - 43.02MB [Orphan]
+
+msedge (PID: 14516) - 27.91MB [Orphan]
+
+msedge (PID: 9848) - 20.15MB [Orphan]
+
+msedge (PID: 13980) - 351.61MB [Orphan]
+
+msedge (PID: 18448) - 23.98MB [Orphan]
+
+msedge (PID: 21168) - 252.44MB [Orphan]
+
+msedge (PID: 21372) - 171.1MB [Orphan]
+
+msedge (PID: 20844) - 154.94MB [Orphan]
+
+msedge (PID: 18548) - 56.23MB [Orphan]
+
+msedge (PID: 19596) - 50.77MB [Orphan]
+
+msedgewebview2 (PID: 61948) - 13.2MB [Orphan]
+
+msedgewebview2 (PID: 88364) - 33.89MB [Orphan]
+
+msedgewebview2 (PID: 91448) - 4.64MB [Orphan]
+
+msedgewebview2 (PID: 14804) - 26.84MB [Orphan]
+
+msedgewebview2 (PID: 21400) - 86.69MB [Orphan]
+
+msedgewebview2 (PID: 22544) - 68.02MB [Orphan]
+
+MsMpEng (PID: 5212) - 304.38MB [Orphan]
+
+mysqld (PID: 6080) - 3.93MB [Orphan]
+
+mysqld (PID: 5184) - 4.03MB [Orphan]
+
+NetworkCap (PID: 3064) - 9.02MB [Orphan]
+
+NisSrv (PID: 13688) - 7.5MB [Orphan]
+
+Notepad (PID: 92936) - 145.39MB [Orphan]
+
+powershell (PID: 101680) - 116.2MB [Orphan]
+
+powershell (PID: 88168) - 68.75MB [Orphan]
+
+powershell (PID: 16504) - 81.49MB [Orphan]
+
+PresentMonService (PID: 1780) - 1.92MB [Orphan]
+
+prevhost (PID: 21204) - 41.45MB [Orphan]
+
+PushNotificationsLongRunningTask (PID: 71892) - 16.8MB [Orphan]
+
+Registry (PID: 184) - 47.16MB [Orphan]
+
+RtkAudUService64 (PID: 5156) - 6.71MB [Orphan]
+
+RtkBtManServ (PID: 12640) - 2.06MB [Orphan]
+
+RuntimeBroker (PID: 63824) - 48.66MB [Orphan]
+
+RuntimeBroker (PID: 66416) - 17.12MB [Orphan]
+
+RuntimeBroker (PID: 98548) - 34.59MB [Orphan]
+
+RuntimeBroker (PID: 9700) - 29.24MB [Orphan]
+
+RuntimeBroker (PID: 16716) - 2.94MB [Orphan]
+
+RuntimeBroker (PID: 19140) - 29.07MB [Orphan]
+
+SearchHost (PID: 98476) - 99.77MB [Orphan]
+
+SearchIndexer (PID: 12508) - 24.82MB [Orphan]
+
+Secure System (PID: 140) - 54.64MB [Orphan]
+
+SecurityHealthService (PID: 13660) - 10.96MB [Orphan]
+
+services (PID: 1284) - 9.97MB [Orphan]
+
+SGSmartAssistant (PID: 90844) - 0.14MB [Orphan]
+
+SGSmartAssistant (PID: 65472) - 2.74MB [Orphan]
+
+SGSmartAssistant (PID: 2876) - 2.73MB [Orphan]
+
+SGTool (PID: 92396) - 63.91MB [Orphan]
+
+ShellExperienceHost (PID: 11536) - 46.11MB [Orphan]
+
+ShellHost (PID: 9096) - 10.06MB [Orphan]
+
+sihost (PID: 7860) - 27.43MB [Orphan]
+
+smss (PID: 736) - 0.31MB [Orphan]
+
+SNAPOS64 (PID: 75264) - 16.58MB [Orphan]
+
+SNAPOSS64 (PID: 4856) - 4.85MB [Orphan]
+
+SogouCloud (PID: 18364) - 34.86MB [Orphan]
+
+SOGOUSmartAssistant (PID: 18580) - 29.71MB [Orphan]
+
+SOGOUSmartAssistant (PID: 18288) - 59.17MB [Orphan]
+
+spoolsv (PID: 5036) - 6.64MB [Orphan]
+
+StartMenuExperienceHost (PID: 93148) - 145.14MB [Orphan]
+
+svchost (PID: 8360) - 11.98MB [Orphan]
+
+svchost (PID: 8424) - 3.32MB [Orphan]
+
+svchost (PID: 8048) - 4.33MB [Services: webthreatdefusersvc, LocalSystemNetworkRestricted] [Orphan]
+
+svchost (PID: 7276) - 17.64MB [Orphan]
+
+svchost (PID: 7288) - 14.38MB [Orphan]
+
+svchost (PID: 9384) - 27.62MB [Services: cbdhsvc, ClipboardSvcGroup] [Orphan]
+
+svchost (PID: 9904) - 17.79MB [Services: UdkUserSvc, UdkSvcGroup] [Orphan]
+
+svchost (PID: 9316) - 12.65MB [Orphan]
+
+svchost (PID: 8804) - 5MB [Orphan]
+
+svchost (PID: 9196) - 9.53MB [Orphan]
+
+svchost (PID: 6904) - 11.54MB [Services: CDPUserSvc, UnistackSvcGroup] [Orphan]
+
+svchost (PID: 5148) - 15.27MB [Orphan]
+
+svchost (PID: 5164) - 2.57MB [Orphan]
+
+svchost (PID: 5092) - 26.15MB [Orphan]
+
+svchost (PID: 4960) - 5.53MB [Orphan]
+
+svchost (PID: 4988) - 2.44MB [Orphan]
+
+svchost (PID: 6824) - 23.08MB [Services: WpnUserService, UnistackSvcGroup] [Orphan]
+
+svchost (PID: 6868) - 1.87MB [Orphan]
+
+svchost (PID: 6124) - 2.81MB [Orphan]
+
+svchost (PID: 5228) - 5MB [Orphan]
+
+svchost (PID: 5908) - 5.5MB [Orphan]
+
+svchost (PID: 9932) - 21.27MB [Orphan]
+
+svchost (PID: 28932) - 2.28MB [Orphan]
+
+svchost (PID: 52244) - 3.07MB [Orphan]
+
+svchost (PID: 25796) - 7.73MB [Orphan]
+
+svchost (PID: 22488) - 9.48MB [Orphan]
+
+svchost (PID: 24024) - 3.21MB [Orphan]
+
+svchost (PID: 97408) - 8.89MB [Orphan]
+
+svchost (PID: 99964) - 2.28MB [Orphan]
+
+svchost (PID: 96964) - 10.11MB [Orphan]
+
+svchost (PID: 87676) - 2.35MB [Orphan]
+
+svchost (PID: 91976) - 5.36MB [Orphan]
+
+svchost (PID: 22080) - 10.76MB [Services: UnistackSvcGroup] [Orphan]
+
+svchost (PID: 18656) - 29.54MB [Orphan]
+
+svchost (PID: 19036) - 8.49MB [Orphan]
+
+svchost (PID: 12516) - 7.87MB [Services: NPSMSvc, LocalService] [Orphan]
+
+svchost (PID: 10596) - 19.77MB [Orphan]
+
+svchost (PID: 11332) - 35.87MB [Orphan]
+
+svchost (PID: 21852) - 6.93MB [Orphan]
+
+svchost (PID: 21940) - 20.49MB [Orphan]
+
+svchost (PID: 21816) - 3.32MB [Orphan]
+
+svchost (PID: 19440) - 6.59MB [Orphan]
+
+svchost (PID: 21576) - 4.86MB [Orphan]
+
+svchost (PID: 4924) - 13.18MB [Orphan]
+
+svchost (PID: 2020) - 6.13MB [Orphan]
+
+svchost (PID: 2028) - 6.04MB [Orphan]
+
+svchost (PID: 2012) - 3.63MB [Orphan]
+
+svchost (PID: 1976) - 7.65MB [Orphan]
+
+svchost (PID: 1980) - 7.8MB [Orphan]
+
+svchost (PID: 2452) - 14.48MB [Orphan]
+
+svchost (PID: 2556) - 6.04MB [Orphan]
+
+svchost (PID: 2248) - 6.35MB [Orphan]
+
+svchost (PID: 2060) - 4.86MB [Orphan]
+
+svchost (PID: 2228) - 8.77MB [Orphan]
+
+svchost (PID: 1888) - 21.51MB [Orphan]
+
+svchost (PID: 1460) - 32.49MB [Orphan]
+
+svchost (PID: 1572) - 18.48MB [Orphan]
+
+svchost (PID: 1148) - 2.1MB [Orphan]
+
+svchost (PID: 844) - 5.66MB [Orphan]
+
+svchost (PID: 1144) - 3.84MB [Orphan]
+
+svchost (PID: 1820) - 3.82MB [Orphan]
+
+svchost (PID: 1860) - 9.95MB [Orphan]
+
+svchost (PID: 1800) - 2.08MB [Orphan]
+
+svchost (PID: 1596) - 17.79MB [Orphan]
+
+svchost (PID: 1628) - 5.84MB [Orphan]
+
+svchost (PID: 2568) - 5.21MB [Orphan]
+
+svchost (PID: 3720) - 19.07MB [Orphan]
+
+svchost (PID: 4324) - 46.39MB [Orphan]
+
+svchost (PID: 3708) - 39.82MB [Orphan]
+
+svchost (PID: 3640) - 4.05MB [Orphan]
+
+svchost (PID: 3688) - 29.61MB [Orphan]
+
+svchost (PID: 4756) - 7.27MB [Orphan]
+
+svchost (PID: 4824) - 7.35MB [Orphan]
+
+svchost (PID: 4748) - 4.11MB [Orphan]
+
+svchost (PID: 4460) - 3.27MB [Orphan]
+
+svchost (PID: 4740) - 5.01MB [Orphan]
+
+svchost (PID: 3508) - 18.37MB [Orphan]
+
+svchost (PID: 2776) - 4.18MB [Orphan]
+
+svchost (PID: 2804) - 8.46MB [Orphan]
+
+svchost (PID: 2640) - 7.43MB [Orphan]
+
+svchost (PID: 2576) - 2.4MB [Orphan]
+
+svchost (PID: 2592) - 8.04MB [Orphan]
+
+svchost (PID: 3256) - 11.23MB [Orphan]
+
+svchost (PID: 3316) - 4.17MB [Orphan]
+
+svchost (PID: 3244) - 16.62MB [Orphan]
+
+svchost (PID: 2868) - 6.05MB [Orphan]
+
+svchost (PID: 2896) - 10.54MB [Orphan]
+
+SysInfoCap (PID: 3028) - 14.32MB [Orphan]
+
+System (PID: 4) - 0.01MB
+
+taskhostw (PID: 22108) - 10.1MB [Orphan]
+
+taskhostw (PID: 8176) - 15.35MB [Orphan]
+
+TextInputHost (PID: 51168) - 127.93MB [Orphan]
+
+TouchpointAnalyticsClientService (PID: 3036) - 40.4MB [Orphan]
+
+Trae CN (PID: 93336) - 356.2MB [Orphan]
+
+Trae CN (PID: 89900) - 56.82MB [Orphan]
+
+Trae CN (PID: 88016) - 237.1MB [Orphan]
+
+Trae CN (PID: 94044) - 126.36MB [Orphan]
+
+Trae CN (PID: 99888) - 98.62MB [Orphan]
+
+Trae CN (PID: 99800) - 193MB [Orphan]
+
+Trae CN (PID: 94052) - 103.95MB [Orphan]
+
+Trae CN (PID: 50364) - 77.78MB [Orphan]
+
+Trae CN (PID: 16016) - 56.55MB [Orphan]
+
+Trae CN (PID: 15212) - 30.24MB [Orphan]
+
+Trae CN (PID: 14860) - 153.65MB [Orphan]
+
+Trae CN (PID: 18796) - 111.07MB [Orphan]
+
+Trae CN (PID: 30360) - 243.29MB [Orphan]
+
+Trae CN (PID: 21048) - 634.3MB [Orphan]
+
+Trae CN (PID: 18916) - 118.67MB [Orphan]
+
+unsecapp (PID: 2008) - 2.91MB [Orphan]
+
+vmcompute (PID: 100132) - 9.46MB [Orphan]
+
+WidgetBoard (PID: 19856) - 36.09MB [Orphan]
+
+WidgetService (PID: 8368) - 29.25MB [Orphan]
+
+WindowsPackageManagerServer (PID: 92860) - 38.08MB [Orphan]
+
+wininit (PID: 1072) - 4.87MB [Orphan]
+
+winlogon (PID: 1172) - 7.08MB [Orphan]
+
+WinStore.App (PID: 95572) - 135.72MB [Orphan]
+
+WmiPrvSE (PID: 97704) - 18.31MB [Orphan]
+
+WmiPrvSE (PID: 10892) - 20.28MB [Orphan]
+
+WmiPrvSE (PID: 4180) - 10.53MB [Orphan]
+
+WMIRegistrationService (PID: 5128) - 2.75MB [Orphan]
+
+wpscloudsvr (PID: 89784) - 4.69MB [Orphan]
+
+wslservice (PID: 5200) - 20.16MB [Orphan]
+
+Legend:
+  [Services: ...] = Services contained in svchost.exe
+  [Orphan] = Orphan process (parent not found)
+
